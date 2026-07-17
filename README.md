@@ -139,8 +139,3 @@ Heart_Disease_Prediction/
 
 ---
 
-## 👨‍💻 Author
-
-**Hemanthkumar Kumaravel**
-
-GitHub: https://github.com/HemanthKumar07
